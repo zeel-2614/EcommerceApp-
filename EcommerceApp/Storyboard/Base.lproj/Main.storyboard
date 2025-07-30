@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="OnC-aB-RkC">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Splash View Controller-->
+        <scene sceneID="4R8-6f-5N7">
+            <objects>
+                <viewController storyboardIdentifier="SplashViewController" id="ZqD-Ri-afB" customClass="SplashViewController" customModule="EcommerceApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="AY2-u3-jRm">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_Splashlogo" translatesAutoresizingMaskIntoConstraints="NO" id="HJx-dN-9g0">
+                                <rect key="frame" x="65" y="236.66666666666663" width="310" height="403"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Shopping App" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="o1b-pL-B9c">
+                                <rect key="frame" x="10" y="534.66666666666663" width="420" height="30"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="25"/>
+                                <color key="textColor" name="colorSplashLabel"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="2nE-x8-k1w"/>
+                        <color key="backgroundColor" name="colorAppBackground"/>
+                        <constraints>
+                            <constraint firstItem="HJx-dN-9g0" firstAttribute="centerY" secondItem="AY2-u3-jRm" secondAttribute="centerY" constant="-40" id="6gj-lK-YKE"/>
+                            <constraint firstItem="HJx-dN-9g0" firstAttribute="centerX" secondItem="AY2-u3-jRm" secondAttribute="centerX" id="AcX-bC-3eI"/>
+                            <constraint firstItem="o1b-pL-B9c" firstAttribute="top" secondItem="HJx-dN-9g0" secondAttribute="bottom" constant="-105" id="EvT-rz-EAI"/>
+                            <constraint firstItem="o1b-pL-B9c" firstAttribute="leading" secondItem="2nE-x8-k1w" secondAttribute="leading" constant="10" id="GoS-Ag-tBI"/>
+                            <constraint firstItem="2nE-x8-k1w" firstAttribute="trailing" secondItem="o1b-pL-B9c" secondAttribute="trailing" constant="10" id="duG-ZM-nVJ"/>
+                            <constraint firstItem="HJx-dN-9g0" firstAttribute="leading" secondItem="2nE-x8-k1w" secondAttribute="leading" constant="65" id="qYh-oV-SpP"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="XlN-Lb-bfE"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="PRT-oi-aOx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3000" y="11.92468619246862"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="lIC-Qz-D8v">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="OnC-aB-RkC" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="kGX-8c-gCI">
+                        <rect key="frame" x="0.0" y="124" width="440" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="ZqD-Ri-afB" kind="relationship" relationship="rootViewController" id="u3k-Fb-T9h"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dFd-np-V6D" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2075.5725190839694" y="11.971830985915494"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="ic_Splashlogo" width="619" height="403"/>
+        <namedColor name="colorAppBackground">
+            <color red="0.97254901960784312" green="0.97647058823529409" blue="0.98039215686274506" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="colorSplashLabel">
+            <color red="0.16078431372549021" green="0.27843137254901962" blue="0.4392156862745098" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

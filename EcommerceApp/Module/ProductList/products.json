@@ -1,0 +1,326 @@
+[
+    {
+        "productId": 1,
+        "strName": "IPhone SE",
+        "doublePrice": 50000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Compact and powerful with A11 Bionic chip.",
+        "strDescription2": "Perfect for those who prefer compact phones. Equipped with A11 Bionic for smooth performance. Classic iPhone design with a physical home button. Great for one-handed use and portability. Runs iOS efficiently without lag. Durable and pocket-friendly build. Touch ID makes unlocking quick and secure. Supports latest apps and features. An ideal first iPhone for users. Budget-friendly with consistent experience.",
+        "strImage1": "ic_IphoneSE_1",
+        "arrImageNames": [
+            "ic_IphoneSE_1",
+            "ic_IphoneSE_2",
+            "ic_IphoneSE_3",
+            "ic_IphoneSE_4",
+            "ic_IphoneSE_5"
+        ],
+        "objProductCategory": "iphoneSE",
+        "categoryId": 1
+    },
+    {
+        "productId": 2,
+        "strName": "IPhone 8",
+        "doublePrice": 60000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Larger display and dual camera system.",
+        "strDescription2": "Features a familiar design with Touch ID. Larger Retina display for comfortable viewing. Fast and responsive performance with A11 chip. Captures quality photos with 12MP camera. Great for social media and video calls. Wireless charging adds convenience. Water and dust resistant build. Available in stylish colors and finishes. Still receives software updates from Apple. Reliable daily phone with a classic feel.",
+        "strImage1": "ic_Iphone8_1",
+        "arrImageNames": [
+            "ic_Iphone8_1",
+            "ic_Iphone8_2",
+            "ic_Iphone8_3",
+            "ic_Iphone8_4",
+            "ic_Iphone8_5"
+        ],
+        "objProductCategory": "iphone8",
+        "categoryId": 2
+    },
+    {
+        "productId": 3,
+        "strName": "IPhone 9",
+        "doublePrice": 70000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Edge-to-edge OLED display with Face ID.",
+        "strDescription2": "Modern design meets familiar usability. Edge-to-edge OLED display for rich visuals. Face ID replaces Touch ID seamlessly. Fast and secure authentication process. Great for gaming and streaming. A13 chip ensures smooth multitasking. Ideal for users upgrading older iPhones. Sleek body with glass back and wireless charging. Supports AR experiences and newer features. Balanced device for work and fun.",
+        "strImage1": "ic_Iphone9_1",
+        "arrImageNames": [
+            "ic_Iphone9_1",
+            "ic_Iphone9_2",
+            "ic_Iphone9_3",
+            "ic_Iphone9_4",
+            "ic_Iphone9_5"
+        ],
+        "objProductCategory": "iphone9",
+        "categoryId": 3
+    },
+    {
+        "productId": 4,
+        "strName": "IPhone X",
+        "doublePrice": 55000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Colorful phone with Liquid Retina display.",
+        "strDescription2": "A revolutionary design in iPhone history. First iPhone with Face ID and no home button. OLED screen brings deep blacks and vivid colors. Premium build with stainless steel and glass. Wireless charging and water resistance included. Performs great even with demanding apps. Dual rear cameras with portrait mode. Compact form with immersive screen. Still holds up well in 2025 for daily tasks. Ideal choice for those wanting innovation.",
+        "strImage1": "ic_IphoneX_1",
+        "arrImageNames": [
+            "ic_IphoneX_1",
+            "ic_IphoneX_2",
+            "ic_IphoneX_3",
+            "ic_IphoneX_4",
+            "ic_IphoneX_5"
+        ],
+        "objProductCategory": "iphoneX",
+        "categoryId": 4
+    },
+    {
+        "productId": 5,
+        "strName": "IPhone 11",
+        "doublePrice": 80000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Refined design with Super Retina OLED.",
+        "strDescription2": "Colorful and modern with excellent performance. Super Retina XDR OLED display is stunning. A13 Bionic chip handles apps with ease. Dual-camera system improves photography. Night mode enhances low-light shots. Great battery life for all-day usage. Perfect for everyday and social use. Supports fast charging and wireless charging. Water resistant for added peace of mind. A solid upgrade for most users.",
+        "strImage1": "ic_Iphone11_1",
+        "arrImageNames": [
+            "ic_Iphone11_1",
+            "ic_Iphone11_2",
+            "ic_Iphone11_3",
+            "ic_Iphone11_4",
+            "ic_Iphone11_5"
+        ],
+        "objProductCategory": "iphone11",
+        "categoryId": 5
+    },
+    {
+        "productId": 6,
+        "strName": "IPhone 11 Pro Max",
+        "doublePrice": 65000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Dual camera system and A13 Bionic chip.",
+        "strDescription2": "Built for users who want professional-grade tech. Triple-camera system with wide, ultra-wide, and telephoto. Captures stunning photos and 4K videos. A13 Bionic chip delivers top-tier performance. Largest battery in 2019 iPhone lineup. Excellent for content creation and gaming. OLED screen is bright and color-accurate. Premium stainless steel frame and glass back. Face ID for secure and fast unlock. Supports wireless and fast charging.",
+        "strImage1": "ic_Iphone11promax_1",
+        "arrImageNames": [
+            "ic_Iphone11promax_1",
+            "ic_Iphone11promax_2",
+            "ic_Iphone11promax_3",
+            "ic_Iphone11promax_4",
+            "ic_Iphone11promax_5"
+        ],
+        "objProductCategory": "iphone11",
+        "categoryId": 5
+    },
+    {
+        "productId": 7,
+        "strName": "IPhone 12",
+        "doublePrice": 85000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Sleek design with 5G support.",
+        "strDescription2": "Compact and powerful with A14 Bionic chip. Ceramic Shield front for better durability. Supports MagSafe accessories and wireless charging. Dual-camera system with night mode on both lenses. OLED display brings vivid colors and clarity. Ideal for everyday use and content consumption. 5G speeds improve streaming and downloads. Flat-edge aluminum design feels premium. Water and dust resistant. Available in multiple color options.",
+        "strImage1": "ic_Iphone12_1",
+        "arrImageNames": [
+            "ic_Iphone12_1",
+            "ic_Iphone12_2",
+            "ic_Iphone12_3",
+            "ic_Iphone12_4",
+            "ic_Iphone12_5"
+        ],
+        "objProductCategory": "iphone12",
+        "categoryId": 6
+    },
+    {
+        "productId": 8,
+        "strName": "IPhone 12 Pro Max",
+        "doublePrice": 85000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Sleek design with 5G support.",
+        "strDescription2": "Compact and powerful with A14 Bionic chip. Ceramic Shield front for better durability. Supports MagSafe accessories and wireless charging. Dual-camera system with night mode on both lenses. OLED display brings vivid colors and clarity. Ideal for everyday use and content consumption. 5G speeds improve streaming and downloads. Flat-edge aluminum design feels premium. Water and dust resistant. Available in multiple color options.",
+        "strImage1": "ic_Iphone12promax_1",
+        "arrImageNames": [
+            "ic_Iphone12promax_1",
+            "ic_Iphone12promax_2",
+            "ic_Iphone12promax_3",
+            "ic_Iphone12promax_4",
+            "ic_Iphone12promax_5"
+        ],
+        "objProductCategory": "iphone12",
+        "categoryId": 6
+    },
+    {
+        "productId": 9,
+        "strName": "IPhone 13",
+        "doublePrice": 90000.0,
+        "strCategory": "Mobile",
+        "strDescription": "A15 Bionic chip and better battery life.",
+        "strDescription2": "Refined design and long battery life. Diagonal dual-camera layout for improved stabilization. Cinematic mode adds pro-like video focus effects. A15 chip ensures smooth multitasking and gaming. Bright Super Retina XDR display. Photographic Styles for personalized images. Lightweight yet durable aluminum build. Compatible with MagSafe. Comes in fresh and vibrant colors. Solid upgrade over iPhone 12.",
+        "strImage1": "ic_Iphone13_1",
+        "arrImageNames": [
+            "ic_Iphone13_1",
+            "ic_Iphone13_2",
+            "ic_Iphone13_3",
+            "ic_Iphone13_4",
+            "ic_Iphone13_5"
+        ],
+        "objProductCategory": "iphone13",
+        "categoryId": 7
+    },
+    {
+        "productId": 10,
+        "strName": "IPhone 13 Pro Max",
+        "doublePrice": 90000.0,
+        "strCategory": "Mobile",
+        "strDescription": "A15 Bionic chip and better battery life.",
+        "strDescription2": "Refined design and long battery life. Diagonal dual-camera layout for improved stabilization. Cinematic mode adds pro-like video focus effects. A15 chip ensures smooth multitasking and gaming. Bright Super Retina XDR display. Photographic Styles for personalized images. Lightweight yet durable aluminum build. Compatible with MagSafe. Comes in fresh and vibrant colors. Solid upgrade over iPhone 12.",
+        "strImage1": "ic_Iphone13promax_1",
+        "arrImageNames": [
+            "ic_Iphone13promax_1",
+            "ic_Iphone13promax_2",
+            "ic_Iphone13promax_3",
+            "ic_Iphone13promax_4",
+            "ic_Iphone13promax_5"
+        ],
+        "objProductCategory": "iphone13",
+        "categoryId": 7
+    },
+    {
+        "productId": 11,
+        "strName": "IPhone 14",
+        "doublePrice": 95000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Crash detection and advanced cameras.",
+        "strDescription2": "Brings safety and power together. Crash Detection automatically calls for help. Action mode stabilizes shaky videos. 12MP main camera with improved low-light performance. A15 chip still delivers great performance. Available in five bold colors. Long battery life and MagSafe support. iOS features like lock screen customization. Durable build with aerospace-grade aluminum. Great choice for most users.",
+        "strImage1": "ic_Iphone14_1",
+        "arrImageNames": [
+            "ic_Iphone14_1",
+            "ic_Iphone14_2",
+            "ic_Iphone14_3",
+            "ic_Iphone14_4",
+            "ic_Iphone14_5"
+        ],
+        "objProductCategory": "iphone14",
+        "categoryId": 8
+    },
+    {
+        "productId": 12,
+        "strName": "IPhone 14 Pro Max",
+        "doublePrice": 95000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Crash detection and advanced cameras.",
+        "strDescription2": "Brings safety and power together. Crash Detection automatically calls for help. Action mode stabilizes shaky videos. 12MP main camera with improved low-light performance. A15 chip still delivers great performance. Available in five bold colors. Long battery life and MagSafe support. iOS features like lock screen customization. Durable build with aerospace-grade aluminum. Great choice for most users.",
+        "strImage1": "ic_Iphone14promax_1",
+        "arrImageNames": [
+            "ic_Iphone14promax_1",
+            "ic_Iphone14promax_2",
+            "ic_Iphone14promax_3",
+            "ic_Iphone14promax_4",
+            "ic_Iphone14promax_5"
+        ],
+        "objProductCategory": "iphone14",
+        "categoryId": 8
+    },
+    {
+        "productId": 13,
+        "strName": "IPhone 15",
+        "doublePrice": 100000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Dynamic Island and USB-C port.",
+        "strDescription2": "Latest generation with cutting-edge features. Dynamic Island replaces notch with interactive UI. USB-C replaces Lightning for universal compatibility. A16 chip offers unmatched performance. Advanced camera system for amazing photos. Lighter and more durable with titanium frame. Great for photography, video, and gaming. Super Retina XDR display looks fantastic. Improved battery and MagSafe charging. Flagship experience with sleek design.",
+        "strImage1": "ic_Iphone15_1",
+        "arrImageNames": [
+            "ic_Iphone15_1",
+            "ic_Iphone15_2",
+            "ic_Iphone15_3",
+            "ic_Iphone15_4",
+            "ic_Iphone15_5"
+        ],
+        "objProductCategory": "iphone15",
+        "categoryId": 9
+    },
+    {
+        "productId": 14,
+        "strName": "IPhone 15 Pro Max",
+        "doublePrice": 100000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Dynamic Island and USB-C port.",
+        "strDescription2": "Latest generation with cutting-edge features. Dynamic Island replaces notch with interactive UI. USB-C replaces Lightning for universal compatibility. A16 chip offers unmatched performance. Advanced camera system for amazing photos. Lighter and more durable with titanium frame. Great for photography, video, and gaming. Super Retina XDR display looks fantastic. Improved battery and MagSafe charging. Flagship experience with sleek design.",
+        "strImage1": "ic_Iphone15promax_1",
+        "arrImageNames": [
+            "ic_Iphone15promax_1",
+            "ic_Iphone15promax_2",
+            "ic_Iphone15promax_3",
+            "ic_Iphone15promax_4",
+            "ic_Iphone15promax_5"
+        ],
+        "objProductCategory": "iphone15",
+        "categoryId": 9
+    },
+    {
+        "productId": 15,
+        "strName": "IPhone 16",
+        "doublePrice": 110000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Even brighter display and AI-powered features.",
+        "strDescription2": "Cutting-edge with next-gen performance. AI enhancements for photography and app suggestions. Thinner bezels with brighter OLED panel. A17 chip handles any workload with ease. Smart HDR and enhanced night mode. USB-C port with faster data transfer. Durable yet lightweight titanium alloy frame. Perfect for creators and power users. Comes with iOS 19 preinstalled. Future-ready and beautifully designed.",
+        "strImage1": "ic_Iphone16_1",
+        "arrImageNames": [
+            "ic_Iphone16_1",
+            "ic_Iphone16_2",
+            "ic_Iphone16_3",
+            "ic_Iphone16_4",
+            "ic_Iphone16_5"
+        ],
+        "objProductCategory": "iphone16",
+        "categoryId": 10
+    },
+    {
+        "productId": 16,
+        "strName": "IPhone 16 Pro Max",
+        "doublePrice": 110000.0,
+        "strCategory": "Mobile",
+        "strDescription": "Even brighter display and AI-powered features.",
+        "strDescription2": "Cutting-edge with next-gen performance. AI enhancements for photography and app suggestions. Thinner bezels with brighter OLED panel. A17 chip handles any workload with ease. Smart HDR and enhanced night mode. USB-C port with faster data transfer. Durable yet lightweight titanium alloy frame. Perfect for creators and power users. Comes with iOS 19 preinstalled. Future-ready and beautifully designed.",
+        "strImage1": "ic_Iphone16promax_1",
+        "arrImageNames": [
+            "ic_Iphone16promax_1",
+            "ic_Iphone16promax_2",
+            "ic_Iphone16promax_3",
+            "ic_Iphone16promax_4",
+            "ic_Iphone16promax_5"
+        ],
+        "objProductCategory": "iphone16",
+        "categoryId": 10
+    },
+    {
+        "productId": 17,
+        "strName": "iPad",
+        "doublePrice": 60000.0,
+        "strCategory": "Tablet",
+        "strDescription": "Titanium build with A17 Pro chip.",
+        "strDescription2": "Great for media, drawing, and multitasking. Large Retina display perfect for video and reading. Works smoothly with Apple Pencil and keyboard. Fast chip handles games and apps with ease. Supports split-screen and multitasking features. Long battery life for travel and school. Sleek, minimalist design with solid build. Works well for students and casual users. Good stereo sound and responsive touch. Reliable and easy to use daily tablet.",
+        "strImage1": "ic_Ipad_1",
+        "arrImageNames": [
+            "ic_Ipad_1",
+            "ic_Ipad_2",
+            "ic_Ipad_3",
+            "ic_Ipad_4",
+            "ic_Ipad_5"
+        ],
+        "objProductCategory": "ipad",
+        "categoryId": 11
+    },
+    {
+        "productId": 18,
+        "strName": "iPad Air",
+        "doublePrice": 60000.0,
+        "strCategory": "Tablet",
+        "strDescription": "Powerful and lightweight with M1 chip.",
+        "strDescription2": "Perfect blend of portability and power. M1 chip delivers laptop-level performance. Ideal for multitasking, sketching, and video editing. Compatible with Apple Pencil and Magic Keyboard. 10.9-inch Liquid Retina display with True Tone. USB-C port for fast data and charging. Available in five stunning colors. Touch ID built into top button. iPadOS offers great productivity features. Lightweight, slim, and super versatile.",
+        "strImage1": "ic_Ipadair_1",
+        "arrImageNames": [
+            "ic_Ipadair_1",
+            "ic_Ipadair_2",
+            "ic_Ipadair_3",
+            "ic_Ipadair_4",
+            "ic_Ipadair_5"
+        ],
+        "objProductCategory": "ipad",
+        "categoryId": 11
+    }
+]

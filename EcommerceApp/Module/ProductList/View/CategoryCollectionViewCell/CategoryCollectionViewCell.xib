@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="CategoryCollectionViewCell" customModule="EcommerceApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="282" height="43"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="282" height="43"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="JcK-5a-9R1">
+                        <rect key="frame" x="0.0" y="0.0" width="282" height="43"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="s3S-gn-N7q">
+                                <rect key="frame" x="10" y="10" width="262" height="23"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" name="colorAppBackground"/>
+                        <constraints>
+                            <constraint firstItem="s3S-gn-N7q" firstAttribute="leading" secondItem="JcK-5a-9R1" secondAttribute="leading" constant="10" id="4M2-c2-vyb"/>
+                            <constraint firstItem="s3S-gn-N7q" firstAttribute="top" secondItem="JcK-5a-9R1" secondAttribute="top" constant="10" id="6GM-lX-Ued"/>
+                            <constraint firstAttribute="trailing" secondItem="s3S-gn-N7q" secondAttribute="trailing" constant="10" id="Rw1-QJ-fac"/>
+                            <constraint firstAttribute="bottom" secondItem="s3S-gn-N7q" secondAttribute="bottom" constant="10" id="f8x-kZ-kWt"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="JcK-5a-9R1" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="FRz-jr-Chp"/>
+                <constraint firstAttribute="bottom" secondItem="JcK-5a-9R1" secondAttribute="bottom" id="Gpu-nu-BoQ"/>
+                <constraint firstAttribute="trailing" secondItem="JcK-5a-9R1" secondAttribute="trailing" id="jWg-TG-btV"/>
+                <constraint firstItem="JcK-5a-9R1" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="wWb-Pg-UQy"/>
+            </constraints>
+            <size key="customSize" width="282" height="43"/>
+            <connections>
+                <outlet property="lblTitle" destination="s3S-gn-N7q" id="7fl-yn-4WG"/>
+                <outlet property="mainView" destination="JcK-5a-9R1" id="BdC-nI-NvU"/>
+            </connections>
+            <point key="canvasLocation" x="178.62595419847327" y="17.253521126760564"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <namedColor name="colorAppBackground">
+            <color red="0.97254901960784312" green="0.97647058823529409" blue="0.98039215686274506" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+    </resources>
+</document>

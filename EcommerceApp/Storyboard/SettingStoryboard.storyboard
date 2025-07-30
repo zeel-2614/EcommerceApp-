@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Contact Us View Controller-->
+        <scene sceneID="yKW-R7-g5V">
+            <objects>
+                <viewController storyboardIdentifier="ContactUsViewController" id="iPn-2d-dTb" customClass="ContactUsViewController" customModule="EcommerceApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Dlm-ia-tdf">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="OGm-VJ-3fR">
+                                <rect key="frame" x="20" y="174" width="400" height="460"/>
+                                <subviews>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="IvE-xe-pfn">
+                                        <rect key="frame" x="0.0" y="0.0" width="400" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="6se-Lf-uVJ"/>
+                                            <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="50" id="7dw-7f-Ljt"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                        <textInputTraits key="textInputTraits" returnKeyType="next"/>
+                                        <connections>
+                                            <outlet property="delegate" destination="iPn-2d-dTb" id="iiU-gg-9rV"/>
+                                        </connections>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Email" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Y9k-h8-Gwo">
+                                        <rect key="frame" x="0.0" y="70" width="400" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="gfm-Vc-7fU"/>
+                                            <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="50" id="jnc-wn-PHd"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                        <textInputTraits key="textInputTraits" returnKeyType="next"/>
+                                        <connections>
+                                            <outlet property="delegate" destination="iPn-2d-dTb" id="ck0-3Y-yYs"/>
+                                        </connections>
+                                    </textField>
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pjP-Q8-xqm">
+                                        <rect key="frame" x="0.0" y="140" width="400" height="250"/>
+                                        <color key="backgroundColor" name="colorAppBackground"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="250" id="4C1-NI-AgT"/>
+                                        </constraints>
+                                        <color key="textColor" systemColor="labelColor"/>
+                                        <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="17"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences" returnKeyType="done"/>
+                                        <connections>
+                                            <outlet property="delegate" destination="iPn-2d-dTb" id="2Mm-Oz-pXu"/>
+                                        </connections>
+                                    </textView>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="aFi-TQ-Iye">
+                                        <rect key="frame" x="0.0" y="410" width="400" height="50"/>
+                                        <color key="backgroundColor" name="colorButtonBackground"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="9rO-d3-2E3"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="18"/>
+                                        <color key="tintColor" name="colorTextBackgorund"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Submit">
+                                            <color key="titleColor" name="colorButtonText "/>
+                                        </state>
+                                        <connections>
+                                            <action selector="btnSubmitClick:" destination="iPn-2d-dTb" eventType="touchUpInside" id="gBh-JA-w8I"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" name="colorAppBackground"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="30" id="6NN-E9-VZc"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="niv-gf-3Ux"/>
+                        <color key="backgroundColor" name="colorAppBackground"/>
+                        <constraints>
+                            <constraint firstItem="niv-gf-3Ux" firstAttribute="trailing" secondItem="OGm-VJ-3fR" secondAttribute="trailing" constant="20" id="Ihm-ax-WNG"/>
+                            <constraint firstItem="OGm-VJ-3fR" firstAttribute="centerX" secondItem="Dlm-ia-tdf" secondAttribute="centerX" id="N1B-pM-onI"/>
+                            <constraint firstItem="OGm-VJ-3fR" firstAttribute="top" secondItem="niv-gf-3Ux" secondAttribute="top" constant="50" id="aRE-Fo-kre"/>
+                            <constraint firstItem="OGm-VJ-3fR" firstAttribute="leading" secondItem="niv-gf-3Ux" secondAttribute="leading" constant="20" id="xKA-5i-8KJ"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="btnSubmit" destination="aFi-TQ-Iye" id="h7M-yz-fas"/>
+                        <outlet property="txtEmail" destination="Y9k-h8-Gwo" id="deU-ob-s8J"/>
+                        <outlet property="txtMessage" destination="pjP-Q8-xqm" id="osL-eq-ubs"/>
+                        <outlet property="txtName" destination="IvE-xe-pfn" id="sdJ-Gv-9EC"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="2iv-KK-dgt" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1795" y="3"/>
+        </scene>
+        <!--Setting View Controller-->
+        <scene sceneID="s0d-6b-0kx">
+            <objects>
+                <viewController storyboardIdentifier="SettingViewController" id="Y6W-OH-hqX" customClass="SettingViewController" customModule="EcommerceApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="Kfv-tp-qP2">
+                                <rect key="frame" x="0.0" y="124" width="440" height="764"/>
+                                <color key="backgroundColor" name="colorAppBackground"/>
+                                <connections>
+                                    <outlet property="dataSource" destination="Y6W-OH-hqX" id="e0e-PT-GX9"/>
+                                    <outlet property="delegate" destination="Y6W-OH-hqX" id="U0Z-E5-oLC"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vDu-zF-Fre"/>
+                        <color key="backgroundColor" name="colorAppBackground"/>
+                        <constraints>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="bottom" secondItem="Kfv-tp-qP2" secondAttribute="bottom" id="RRh-SA-eTa"/>
+                            <constraint firstItem="Kfv-tp-qP2" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" id="TXR-xL-ouB"/>
+                            <constraint firstItem="Kfv-tp-qP2" firstAttribute="top" secondItem="vDu-zF-Fre" secondAttribute="top" id="Tph-uP-9mZ"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="Kfv-tp-qP2" secondAttribute="trailing" id="au3-xj-dO3"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="tblSetting" destination="Kfv-tp-qP2" id="ATo-Rr-hg8"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-641" y="3"/>
+        </scene>
+        <!--About Us Using Webview View Controller-->
+        <scene sceneID="0JY-9h-v9M">
+            <objects>
+                <viewController storyboardIdentifier="AboutUsUsingWebviewViewController" id="KND-5y-fzT" customClass="AboutUsUsingWebviewViewController" customModule="EcommerceApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="VC2-2z-byw">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <wkWebView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="XgP-SR-GBe">
+                                <rect key="frame" x="0.0" y="124" width="440" height="764"/>
+                                <color key="backgroundColor" name="colorAppBackground"/>
+                                <wkWebViewConfiguration key="configuration">
+                                    <audiovisualMediaTypes key="mediaTypesRequiringUserActionForPlayback" none="YES"/>
+                                    <wkPreferences key="preferences"/>
+                                </wkWebViewConfiguration>
+                            </wkWebView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="DH2-CP-DaV">
+                                <rect key="frame" x="201.66666666666666" y="459.66666666666669" width="37" height="37"/>
+                                <color key="color" name="colorSplashLabel"/>
+                            </activityIndicatorView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="AQV-SC-uNe"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="XgP-SR-GBe" firstAttribute="top" secondItem="AQV-SC-uNe" secondAttribute="top" id="4SA-t9-sY2"/>
+                            <constraint firstItem="DH2-CP-DaV" firstAttribute="centerY" secondItem="VC2-2z-byw" secondAttribute="centerY" id="9cJ-lN-SfP"/>
+                            <constraint firstItem="AQV-SC-uNe" firstAttribute="bottom" secondItem="XgP-SR-GBe" secondAttribute="bottom" id="V24-11-sAy"/>
+                            <constraint firstItem="XgP-SR-GBe" firstAttribute="leading" secondItem="AQV-SC-uNe" secondAttribute="leading" id="bXP-QW-kSQ"/>
+                            <constraint firstItem="AQV-SC-uNe" firstAttribute="trailing" secondItem="XgP-SR-GBe" secondAttribute="trailing" id="eqX-EA-lxE"/>
+                            <constraint firstItem="DH2-CP-DaV" firstAttribute="centerX" secondItem="VC2-2z-byw" secondAttribute="centerX" id="wzB-86-cVv"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="aboutUsWebView" destination="XgP-SR-GBe" id="ch4-Uw-8ti"/>
+                        <outlet property="indicator" destination="DH2-CP-DaV" id="beN-vg-neE"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="rlh-be-U71" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="188" y="3"/>
+        </scene>
+        <!--About Us View Controller-->
+        <scene sceneID="l2H-DR-n1y">
+            <objects>
+                <viewController storyboardIdentifier="AboutUsViewController" id="91K-lY-sfD" customClass="AboutUsViewController" customModule="EcommerceApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="kRd-x7-C2X">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="F01-Kb-q2p">
+                                <rect key="frame" x="16" y="124" width="408" height="764"/>
+                                <color key="backgroundColor" name="colorAppBackground"/>
+                                <string key="text">Welcome to E-Commerce – Your Global Apple Destination!
+At E-Commerce, we believe in bringing the finest Apple technology right to your fingertips. Whether you’re searching for the latest iPhone, exploring top-tier Apple accessories, or upgrading your digital lifestyle — we’ve got you covered.
+Founded with a passion for innovation and quality, E-Commerce  is your trusted source for genuine Apple products. We’re not just an online store — we’re a community of Apple enthusiasts dedicated to providing:
+Authentic, high-quality products
+
+
+Fast and secure delivery
+
+
+Responsive customer support
+
+
+ Easy return and exchange policy
+
+
+Our vision is to make premium Apple devices accessible to everyone, everywhere — with a seamless shopping experience that matches the elegance of the products we sell.
+Join the E-Commerce family and experience the future — one Apple product at a time.
+</string>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                <connections>
+                                    <outlet property="delegate" destination="91K-lY-sfD" id="fwv-1V-JLP"/>
+                                </connections>
+                            </textView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="ziQ-ER-5Kp"/>
+                        <color key="backgroundColor" name="colorAppBackground"/>
+                        <constraints>
+                            <constraint firstItem="F01-Kb-q2p" firstAttribute="top" secondItem="ziQ-ER-5Kp" secondAttribute="top" id="2S6-A5-bza"/>
+                            <constraint firstItem="ziQ-ER-5Kp" firstAttribute="trailing" secondItem="F01-Kb-q2p" secondAttribute="trailing" constant="16" id="7od-kx-Fzv"/>
+                            <constraint firstItem="F01-Kb-q2p" firstAttribute="leading" secondItem="ziQ-ER-5Kp" secondAttribute="leading" constant="16" id="Qix-2o-Xcf"/>
+                            <constraint firstItem="ziQ-ER-5Kp" firstAttribute="bottom" secondItem="F01-Kb-q2p" secondAttribute="bottom" id="tXx-Nr-qXX"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="txtAboutUs" destination="F01-Kb-q2p" id="g2a-fF-uYQ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="SdX-PS-o6l" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1004" y="4"/>
+        </scene>
+    </scenes>
+    <resources>
+        <namedColor name="colorAppBackground">
+            <color red="0.97254901960784312" green="0.97647058823529409" blue="0.98039215686274506" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="colorButtonBackground">
+            <color red="0.20784313725490197" green="0.47450980392156861" blue="0.74117647058823533" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="colorButtonText ">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="colorSplashLabel">
+            <color red="0.16078431372549021" green="0.27843137254901962" blue="0.4392156862745098" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="colorTextBackgorund">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
