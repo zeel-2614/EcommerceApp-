@@ -6,6 +6,7 @@
 //
 
 import UIKit
+import CoreData
 
 class LoginViewController: UIViewController {
 
@@ -14,6 +15,9 @@ class LoginViewController: UIViewController {
     @IBOutlet weak var btnLogIn: UIButton!
     @IBOutlet weak var btnRegister: UIButton!
     @IBOutlet weak var btnForgetPassword: UIButton!
+    
+    let keychain = KeychainHelper()
+    
     override func viewDidLoad() {
        
         super.viewDidLoad()
@@ -42,39 +46,49 @@ class LoginViewController: UIViewController {
 
     @IBAction func btnLoginClick(_ sender: Any) {
         
+        if txtEmail.text == "" && txtPassword.text == "" {
+            UIAlertController.showAlert(title: "Missing Info", message: "Please enter your email and password.", viewController: self)
+        }
+        
+        
         let email = txtEmail.text ?? ""
         let password = txtPassword.text ?? ""
-        if email.isEmpty && password.isEmpty {
-            UIAlertController.showAlert(title: "Missing Info", message: "Please enter your email and password.", viewController: self)
-        } else if email.isEmpty{
-            UIAlertController.showAlert(title: "Email Is Missing", message: "Please enter your email", viewController: self)
-        } else  if !UIAlertController.isValidEmail(txtEmail.text ?? "") {
-            UIAlertController.showAlert(
-                title: "Invalid Email",
-                message: "Please enter a valid email address.",
-                viewController: self
-            )
-            return
-        } else if password.isEmpty{
-            UIAlertController.showAlert(title: "Password is Missing", message: "Please enter your password", viewController: self)
-        } else if !UIAlertController.isValidPassword(txtPassword.text ?? "") {
-            UIAlertController.showAlert(
-                title: "Invalid Password",
-                message: """
-                        Password must be at least 8 characters long, 
-                        contain at least 1 uppercase letter, 
-                        1 lowercase letter, 1 number, and 1 special character.
-                        """,
-                viewController: self
-            )
-            return
-        } else {
-            KeychainHelper.save(key: "LoginStatus", value: "true")
-            let storyboard = UIStoryboard(name: "ProductStoryboard", bundle: nil)
-            if let pvc = storyboard.instantiateViewController(withIdentifier: "ProductViewController") as? ProductViewController {
-                self.navigationController?.pushViewController(pvc, animated: true)
-            }
-        }
+        
+        guard let appDelegate = UIApplication.shared.delegate as? AppDelegate else { return }
+        let context = appDelegate.persistentContainer.viewContext
+
+        let fetchRequest = NSFetchRequest<NSManagedObject>(entityName: "User")
+        fetchRequest.predicate = NSPredicate(format: "email == %@ AND password == %@", email, password)
+
+        do {
+               let users = try context.fetch(fetchRequest)
+            print("")
+
+               if users.count > 0 {
+                   print("Login successful")
+                   KeychainHelper.save(key: "LoginStatus", value: "true")
+
+                   let storyboard = UIStoryboard(
+                       name: "ProductStoryboard",
+                       bundle: nil
+                   )
+                   if let vc = storyboard.instantiateViewController(
+                       withIdentifier: "ProductViewController"
+                   ) as? ProductViewController {
+                       self.navigationController?.pushViewController(
+                           vc,
+                           animated: true
+                       )
+                   }
+               }
+            else {
+                   UIAlertController.showAlert(title: "Error", message: "Invalid Email or Password", viewController: self)
+               }
+           }
+        catch {
+               print("Fetch failed: \(error.localizedDescription)")
+               UIAlertController.showAlert(title: "Error", message: "Something went wrong.", viewController: self)
+           }
     }
     
     @IBAction func btnRegister(_ sender: Any) {

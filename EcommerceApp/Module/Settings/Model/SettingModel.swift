@@ -43,3 +43,8 @@ class SettingSection: NSObject {
         self.arrSetting = arrSetting
     }
 }
+
+struct SettingOption {
+    var title: String
+    var intTag: Int = 6
+}
